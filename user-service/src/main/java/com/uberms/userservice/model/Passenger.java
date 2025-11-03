@@ -23,7 +23,7 @@ public class Passenger extends BaseEntity {
     @Column(name = "phone_country_code", nullable = false)
     private String phoneCountryCode;
 
-    @Column(name = "phone_country", nullable = false)
+    @Column(name = "phone_number", nullable = false)
     private String phoneNumber;
 
     @OneToMany(mappedBy = "passenger", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
